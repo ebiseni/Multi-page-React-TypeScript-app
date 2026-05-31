@@ -2,17 +2,17 @@ export default function AdminPanel() {
   return (
     <div
       style={{
-        backgroundColor: "#1e1e1e", // Dark charcoal gray background
-        color: "#ffffff", // White description text
+        backgroundColor: "#1e1e1e",
+        color: "#ffffff",
         padding: "30px 20px",
         borderRadius: "12px",
         marginTop: "20px",
-        border: "1px solid #ef4444", // Dark red border to indicate Admin area
-        boxShadow: "0 4px 12px rgba(239, 68, 68, 0.1)", // Soft red glow
+        border: "1px solid #ef4444",
+        boxShadow: "0 4px 12px rgba(239, 68, 68, 0.1)",
       }}
     >
       <h3 style={{ margin: "0 0 12px 0", color: "#f87171" }}>
-        ⚙️ Critical Admin Controls
+        Critical Admin Controls
       </h3>
 
       <p style={{ color: "#aaa", marginBottom: "20px" }}>

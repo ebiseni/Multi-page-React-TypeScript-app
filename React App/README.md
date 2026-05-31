@@ -1,6 +1,6 @@
 # Multi-Page React TypeScript Application (Role-Based Access Control)
 
-# Role-Based Access Control (RBAC) Dashboard
+## Role-Based Access Control (RBAC) Dashboard
 
 A React + TypeScript application that demonstrates authentication, protected routes, role-based authorization, dynamic dashboards, and conditional UI rendering.
 
